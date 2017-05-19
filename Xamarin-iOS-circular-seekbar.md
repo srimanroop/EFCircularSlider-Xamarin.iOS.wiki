@@ -1,4 +1,4 @@
-Welcome to the EFCircularSlider-Xamarin.iOS wiki!
+Welcome to the  Xamarin iOS circular seekbar !
 
 Circular seekbar for Xamarin iOS
 
